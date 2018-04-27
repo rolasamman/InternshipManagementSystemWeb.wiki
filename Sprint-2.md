@@ -1,4 +1,4 @@
-# Sprint 2
+
 ## Sprint Details: 
 ### Title:
 System Implementation Phase 1
