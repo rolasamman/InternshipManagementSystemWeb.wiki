@@ -5,6 +5,6 @@ The activity log is organized into scrum sprints, which in this project they are
 
 
 ## Table of Contents  
-[Sprint1](#Sprint1)  
-[Sprint2](#Sprint2)  
+[Sprint 1](#Sprint1)  
+[Sprint 2](#Sprint2)  
 <a name="headers"/>
