@@ -2,9 +2,9 @@
 ### Title:
 Database Logical Design
 ### Start Date:
-06/03/2018
+01/02/2018
 ### End Date:
-20/03/2018
+07/02/2018
 
 ## Sprint Risks
 None.
