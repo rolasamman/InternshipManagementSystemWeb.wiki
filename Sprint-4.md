@@ -9,6 +9,7 @@ System Implementation Phase 3
 
 ## Sprint Risks
 Not finishing planned use cases on time. 
+User interface does not work as desired.
 
 ## Sprint Backlog
 #### Tasks:
@@ -80,4 +81,6 @@ In addition, I had problems with Time Picking I could not make it consistent on 
 The user interface is a another big challenge it was hard to find the errors when the feature does not appear the proper way. 
 
 ### How should you improve?
-
+* Find a way to handle errors, and not spend much time on one error and work on different things.
+* Keep track of changes in the ViewModel and controllers and ensure the changes are applied in the views. 
+* Comment and document while working on the coding and create the summaries. 
