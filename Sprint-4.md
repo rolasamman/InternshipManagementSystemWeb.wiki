@@ -70,11 +70,14 @@ Not finishing planned use cases on time.
 * Section Page
 * Announcements page
 
+Created partial views for sections in a course, and supervisors in a firm.
 
 
 ### What did not go well?
-
+As the system has many functionalities time was the biggest challenge. I had to make most controllers work correctly and also work on the user interface.  
+I had to add some attributes to some of my models, thus I had to make sure they appear in my views. 
+In addition, I had problems with Time Picking I could not make it consistent on all views and it does it show the way I wanted. 
+The user interface is a another big challenge it was hard to find the errors when the feature does not appear the proper way. 
 
 ### How should you improve?
-
 
