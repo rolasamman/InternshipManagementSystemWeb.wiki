@@ -1,8 +1,8 @@
 ## Sprint Details: 
 ### Title:
-Database Logical Design
+Domain Model
 ### Start Date:
-13/02/2018
+22/02/2018
 ### End Date:
 27/02/2018
 
