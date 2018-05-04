@@ -3,9 +3,9 @@
 ### Title:
 System Implementation Phase 1
 ### Start Date:
-13/03/2018
+6/03/2018
 ### End Date:
-27/03/2018
+20/03/2018
 
 ## Sprint Risks
 Having problems with the relationships in the ERD may cause issues when creating the table. 
